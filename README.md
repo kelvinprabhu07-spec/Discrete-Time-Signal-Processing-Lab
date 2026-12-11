@@ -118,7 +118,7 @@ disp("DFT ANALYSIS COMPLETED");
 disp("UNWANTED FREQUENCIES REMOVED");
 ~~~
 # OUTPUT: 
-<img width="483" height="311" alt="image" src="https://github.com/user-attachments/assets/dcee6866-1dba-4638-b69a-7d7b04c14e94" />
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/c610e6eb-920c-4e70-a849-9665ecb49397" />
 
 
 # RESULTS
